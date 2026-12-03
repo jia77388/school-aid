@@ -369,7 +369,7 @@
                         </svg>
                     </div>
                     <div class="text-left">
-                        <div class="text-2xl font-black" id="hospital-phone">010-12345678</div>
+                        <div class="text-2xl font-black" id="hospital-phone">0316-2068120</div>
                         <div class="text-sm text-white/80" id="hospital-label">校医院 · 本部校区</div>
                     </div>
                 </button>
@@ -613,21 +613,67 @@
                         photo: "https://s41.ax1x.com/2026/07/01/pmdhK1K.jpg" 
                     },
                     geometry: { type: "Point", coordinates: [116.654841, 39.530471] }
+                },
+                {
+                    type: "Feature",
+                    properties: { 
+                        id: "AED_CPPU_011", 
+                        name: "校医院(AED)", 
+                        address: "校医院-室内-大厅", 
+                        description: "位于校医院室内大厅，红色AED标识盒内，24小时可取用", 
+                        campus: "本部校区", 
+                        hours: "全天候开放", 
+                        photo: "https://s41.ax1x.com/2026/12/03/pnxCfkq.jpg" 
+                    },
+                    geometry: { type: "Point", coordinates: [116.656972, 39.529327] }
                 }
             ]
         };
 
+        // 建筑标注数据（含用户手动标注，所有人可见）
         const BUILDING_DATA = [
-            { id: "building_001", name: "主办公楼", coordinates: [116.660493, 39.53223] },
+            { id: "building_001", name: "主办公楼", coordinates: [116.660493, 39.532230] },
             { id: "building_002", name: "启智楼", coordinates: [116.660303, 39.533389] },
             { id: "building_003", name: "大学生活动中心", coordinates: [116.662194, 39.534048] },
             { id: "building_004", name: "明德楼", coordinates: [116.660108, 39.535279] },
             { id: "building_005", name: "学生4号公寓", coordinates: [116.658548, 39.533136] },
             { id: "building_006", name: "学生10号公寓", coordinates: [116.658194, 39.535694] },
             { id: "building_007", name: "工程食堂", coordinates: [116.657579, 39.533281] },
-            { id: "building_008", name: "操场", coordinates: [116.653809, 39.533221] },
-            { id: "building_009", name: "维和训练场", coordinates: [116.656213, 39.533403] },
-            { id: "building_010", name: "室内靶场", coordinates: [116.654841, 39.530471] },
+            { id: "building_008", name: "维和训练场", coordinates: [116.656213, 39.533403] },
+            { id: "building_009", name: "室内靶场", coordinates: [116.654841, 39.530471] },
+            { id: "building_010", name: "学生9号公寓", coordinates: [116.658124, 39.535310] },
+            { id: "building_011", name: "学生8号公寓", coordinates: [116.658198, 39.534849] },
+            { id: "building_012", name: "学生7号公寓", coordinates: [116.658124, 39.534445] },
+            { id: "building_013", name: "学生6号公寓", coordinates: [116.658186, 39.533992] },
+            { id: "building_014", name: "2号办公楼", coordinates: [116.658359, 39.531661] },
+            { id: "building_015", name: "3号办公楼", coordinates: [116.658012, 39.531189] },
+            { id: "building_016", name: "清真食堂", coordinates: [116.657731, 39.531877] },
+            { id: "building_017", name: "1号宿舍楼", coordinates: [116.658552, 39.532162] },
+            { id: "building_018", name: "2号宿舍楼", coordinates: [116.658405, 39.532482] },
+            { id: "building_019", name: "3号宿舍楼", coordinates: [116.658452, 39.532797] },
+            { id: "building_020", name: "校史馆", coordinates: [116.659079, 39.531538] },
+            { id: "building_021", name: "研究生楼", coordinates: [116.659767, 39.534549] },
+            { id: "building_022", name: "11号宿舍楼", coordinates: [116.660659, 39.534610] },
+            { id: "building_023", name: "实验楼", coordinates: [116.659901, 39.533954] },
+            { id: "building_024", name: "科研楼", coordinates: [116.660701, 39.534012] },
+            { id: "building_025", name: "网络教室", coordinates: [116.659311, 39.533550] },
+            { id: "building_026", name: "教材库", coordinates: [116.659239, 39.533179] },
+            { id: "building_027", name: "实验楼", coordinates: [116.659467, 39.532654] },
+            { id: "building_028", name: "图书馆", coordinates: [116.661507, 39.532796] },
+            { id: "building_029", name: "报告厅", coordinates: [116.661616, 39.533448] },
+            { id: "building_030", name: "维修队", coordinates: [116.661096, 39.535966] },
+            { id: "building_031", name: "洗浴楼", coordinates: [116.662047, 39.535788] },
+            { id: "building_032", name: "印刷厂", coordinates: [116.662130, 39.535559] },
+            { id: "building_033", name: "礼堂", coordinates: [116.662300, 39.531813] },
+            { id: "building_034", name: "操场", coordinates: [116.654830, 39.531742] },
+            { id: "building_035", name: "健身房", coordinates: [116.662477, 39.533615] },
+            { id: "building_036", name: "教工食堂", coordinates: [116.662086, 39.533054] },
+            { id: "building_037", name: "特勤学院", coordinates: [116.662431, 39.532676] },
+            { id: "building_038", name: "涉外安保学院", coordinates: [116.662786, 39.532213] },
+            { id: "building_039", name: "5号宿舍楼", coordinates: [116.658351, 39.533438] },
+            { id: "building_040", name: "国际执法合作学院", coordinates: [116.661546, 39.534076] },
+            { id: "building_041", name: "被装库", coordinates: [116.661157, 39.535680] },
+            { id: "building_042", name: "校医院", coordinates: [116.656972, 39.529327] },
         ];
 
         // 急救知识数据
@@ -871,7 +917,7 @@
         let buildingLabels = null;
         let customMarkers = [];
         let customMarkerLayer = null;
-        let currentTab = 'map';
+                let currentTab = 'map';
         let manualMode = false;
         let aedTapLockId = null;
         let aedTapLockAt = 0;
@@ -891,7 +937,7 @@
             }, 500);
             
             const hour = new Date().getHours();
-            const hospitalPhone = hour >= 8 && hour < 17 ? '0635-12345678' : '0635-12345679';
+            const hospitalPhone = '0316-2068120';
             const hospitalLabel = hour >= 8 && hour < 17 ? '校医院 · 本部校区（工作日白天）' : '校医院 · 本部校区（夜间值班）';
             document.getElementById('hospital-phone').textContent = hospitalPhone;
             document.getElementById('hospital-label').textContent = hospitalLabel;
@@ -1109,8 +1155,10 @@ function fitMapToCampus() {
         new TMap.LatLng(maxLat + padding, maxLng + padding)
     );
 
-    map.setViewport({ bounds: bounds });
-    map.setMaxBounds(bounds);
+    map.fitBounds(bounds, { padding: 20 });
+    if (typeof map.setMaxBounds === 'function') {
+        map.setMaxBounds(bounds);
+    }
 }
 
         function renderBuildingLabels() {
@@ -1251,6 +1299,7 @@ function deleteCustomMarker(id) {
     saveCustomMarkers();
     renderCustomMarkers();
 }
+
 
 function calculateDistance(lat1, lng1, lat2, lng2) {
     const R = 6371000;
