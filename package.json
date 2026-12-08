@@ -1,0 +1,13 @@
+{
+  "name": "campus-aed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园应急救护系统 - AED地图与AI急救顾问",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

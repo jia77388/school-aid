@@ -1,7 +1,7 @@
 // ========== AI Agent - DeepSeek API (Streaming + Markdown) ==========
 
-const DEEPSEEK_API_KEY = 'sk-37d5cc14ff3649d7a9dde0d8eea77a7f';
-const DEEPSEEK_API_URL = 'https://api.deepseek.com/v1/chat/completions';
+// API key 保存在服务端（server.js / .env），前端不再包含
+const DEEPSEEK_API_URL = '/api/chat';
 
 let aiMessages = [];
 let isAiThinking = false;
@@ -92,7 +92,7 @@ async function sendMessage(text) {
     try {
         const response = await fetch(DEEPSEEK_API_URL, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + DEEPSEEK_API_KEY },
+            headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ model: 'deepseek-chat', messages: aiMessages, temperature: 0.7, max_tokens: 1500, stream: true }),
             signal: abortController.signal
         });
