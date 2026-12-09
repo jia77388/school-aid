@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/AED.html"
+  status = 200
+
+[[edge_functions]]
+  path = "/api/chat"
+  function = "chat"
